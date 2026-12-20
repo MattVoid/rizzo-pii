@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#1F5E4B" android:pathData="M0,0h108v108h-108z" />
+    <!-- foglio -->
+    <path android:fillColor="#FFFFFF" android:pathData="M34,24h32l10,10v50h-42z" />
+    <!-- righe coperte -->
+    <path android:fillColor="#1F5E4B" android:pathData="M40,42h28v6h-28z M40,54h18v6h-18z M40,66h24v6h-24z" />
+    <path android:fillColor="#9FD3C0" android:pathData="M60,54h8v6h-8z" />
+</vector>

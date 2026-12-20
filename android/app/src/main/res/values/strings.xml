@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Rizzo PII</string>
+    <string name="input_hint">Incolla qui il testo, oppure apri un PDF</string>
+    <string name="model_missing">Al primo avvio serve il modello di anonimizzazione (%1$s, una volta sola). Conviene il Wi-Fi. Dopo, l\'app funziona senza internet e il testo non lascia mai il telefono.</string>
+</resources>
