@@ -18,7 +18,12 @@ android {
         versionName = "0.1.0"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         ndk { abiFilters += listOf("arm64-v8a", "x86_64") }
+        // libdjl_tokenizer.so dipende da libc++_shared.so, che l'AAR di DJL non include:
+        // una libreria C++ vuota compilata con lo STL condiviso lo fa impacchettare.
+        externalNativeBuild { cmake { arguments += "-DANDROID_STL=c++_shared" } }
     }
+
+    externalNativeBuild { cmake { path = file("src/main/cpp/CMakeLists.txt") } }
 
     buildTypes {
         release {
@@ -43,7 +48,10 @@ android {
                 "native/**",
             )
         }
-        jniLibs { useLegacyPackaging = true }
+        jniLibs {
+            useLegacyPackaging = true
+            pickFirsts += "**/libc++_shared.so"
+        }
     }
 }
 
