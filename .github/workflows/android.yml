@@ -102,6 +102,7 @@ jobs:
         if: always()
         with:
           name: android-build
+          overwrite: true
           path: |
             android/app/build/outputs/apk/**/*.apk
             android/parity/ref.json
@@ -165,6 +166,7 @@ jobs:
         if: always()
         with:
           name: device-test
+          overwrite: true
           path: |
             instrument.txt
             parity-log.txt
